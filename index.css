@@ -47,6 +47,12 @@
     background-image: var(--background-image-grain);
   }
 
+  .is-scrolling .noise-overlay {
+    mix-blend-mode: normal !important;
+    opacity: 0.08;
+  }
+
+
   .stamped-text {
     color: var(--color-vintage-dark);
     mix-blend-mode: multiply;

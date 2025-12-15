@@ -15,7 +15,7 @@ export const useActiveSection = (sections: number) => {
     const next = Math.min(sections - 1, Math.max(0, Math.round(scroll.offset * (sections - 1))));
     if (next !== last.current) {
       last.current = next;
-      setActive(next);
+      React.startTransition(() => setActive(next));
     }
   });
 

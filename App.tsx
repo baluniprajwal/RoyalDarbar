@@ -104,8 +104,8 @@ const App: React.FC = () => {
             shadows={false}
             camera={{ position: [0, 0, 5], fov: 32 }}
             /* Optimize: cap DPR modestly for smoother scroll */
-            dpr={[1, 1.25]}
-            gl={{ antialias: true, powerPreference: 'high-performance' }}
+            dpr={1}
+            gl={{ antialias: false, powerPreference: 'high-performance' }}
           >
             {/* Subtle Fog for depth - Matches Paper background */}
             <fog attach="fog" args={['#F2EEE5', 5, 15]} />
